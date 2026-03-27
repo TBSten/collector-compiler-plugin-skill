@@ -1,0 +1,6 @@
+[submodule "references/metro"]
+	path = references/metro
+	url = https://github.com/ZacSweers/metro.git
+[submodule "references/koin-compiler-plugin"]
+	path = references/koin-compiler-plugin
+	url = https://github.com/InsertKoinIO/koin-compiler-plugin.git
