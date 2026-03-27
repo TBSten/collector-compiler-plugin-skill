@@ -2,6 +2,12 @@
 
 Kotlin Compiler Plugin によるモジュールを超えたオブジェクト収集（コンパイル時 ServiceLoader）の仕組みを、Claude Code の skill として配布するプロジェクト。
 
+## インストール
+
+```sh
+npx skills add TBSten/collector-compiler-plugin-skill --skill collector-compiler-plugin
+```
+
 ## 背景
 
 [metro](https://github.com/ZacSweers/metro) や [koin-compiler-plugin](https://github.com/InsertKoinIO/koin-compiler-plugin) では、Kotlin Compiler Plugin を使って複数モジュールにまたがるアノテーション付きクラスをコンパイル時に収集・集約する仕組みが実装されている。
