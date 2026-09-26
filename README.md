@@ -1,5 +1,8 @@
 # collector-compiler-plugin-skill
 
+> [!CAUTION]
+> このリポジトリは [TBSten/skills に移動](https://github.com/TBSten/skills/blob/main/skills/collector-compiler-plugin.ja.md) しました。
+
 Kotlin Compiler Plugin によるモジュールを超えたオブジェクト収集（コンパイル時 ServiceLoader）の仕組みを、Claude Code の skill として配布するプロジェクト。
 
 ## インストール
